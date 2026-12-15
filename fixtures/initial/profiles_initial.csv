@@ -1,0 +1,4 @@
+member_id,member_name,country,enrollment_date,profile_version,last_flight_date,dob,tier_code
+P100,Jordan Demo,AUS,2020-03-01,10,2024-02-01,1990-05-02,GLD
+P200,Taylor Demo,USA,2018-04-14,4,2024-01-31,,SLV
+P300,Morgan Demo,CAN,2023-02-05,1,,,PLT

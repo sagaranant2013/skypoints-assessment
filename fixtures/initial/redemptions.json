@@ -1,0 +1,18 @@
+[
+  {
+    "member_id": "P100",
+    "feed_date": "20240501",
+    "redemptions": [
+      {"txn_id": "DEMO-1", "txn_date": "20240428", "partner": "Demo Air", "miles_redeemed": 1000, "status": "COMPLETED"},
+      {"txn_id": "DEMO-2", "txn_date": "20240429", "partner": "Demo Air", "miles_redeemed": 2000, "status": "PENDING"}
+    ]
+  },
+  {
+    "member_id": "P999",
+    "feed_date": "20240501",
+    "redemptions": [
+      {"txn_id": "DEMO-3", "txn_date": "20240429", "partner": "Demo Air", "miles_redeemed": 450, "status": "COMPLETED"}
+    ]
+  },
+  {"member_id": "P200", "feed_date": "20240501", "redemptions": []}
+]
