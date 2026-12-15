@@ -23,7 +23,7 @@ On macOS or Linux, use `python3 -m venv .venv`, `mkdir -p private/input`, and us
 
 1. Open [Snowsight](https://app.snowflake.com/) and create a SQL worksheet or SQL workspace file. Use a role with access to create a database and warehouse, such as SYSADMIN if granted.
 2. Run `sql/01_setup.sql`. It creates an extra-small warehouse that auto-suspends after 60 seconds, the database and schemas, a JSON format, a stage, and the raw table. Warehouse usage is charged to your account.
-3. In Snowsight, choose **Create → Load Data into Stage**. Select database `SKYPOINTS`, schema `RAW`, and stage `INBOUND`. Upload the generated files from `output/workbooks/` to the stage root. You can also navigate to the named stage and upload through its details page.
+3. In Snowsight, choose **Ingestion → Add Data → Load files into a Stage**. Select database `SKYPOINTS`, schema `RAW`, and stage `INBOUND`. Upload the generated files from `output/workbooks/` to the stage root. You can also navigate to the named stage and upload through its details page.
 4. Run `sql/02_load_raw.sql`. `COPY INTO` loads the stage files into `SKYPOINTS.RAW.RAW_EVENTS`. Inspect the COPY result and the grouped counts. Expect three rows per workbook and nine in total. Rerunning should leave the deduplicated raw view with the same count.
 
 ## 2. Type and validate profiles
