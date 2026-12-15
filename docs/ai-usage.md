@@ -1,5 +1,5 @@
 # AI usage
 
-ChatGPT profiled the supplied workbooks and helped draft the source contract, Python adapter, SQL, tests, and demo fixtures. The work treated workbook IDs and versions as unverified, used a fixed as-of date for repeatability, and used synthetic profiles to demonstrate a verified move. The source contract and README explain those choices.
+I used ChatGPT to profile the supplied workbooks and draft the initial Python loader, Snowflake SQL, tests, and demo fixtures.
 
-Python conversion and tests were executed locally. Run the numbered SQL scripts and demo assertions in Snowflake before submitting the assessment.
+I ran the pipeline end to end in Snowflake and checked the results at each stage. In the country-move demo, I verified that member P100 moved from Australia to India and stayed there when an older Australian profile arrived later. I also checked that the redemption join preserved a transaction with no matching member profile. The final results are recorded in [validation-results.md](validation-results.md).
